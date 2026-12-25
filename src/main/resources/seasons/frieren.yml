@@ -1,0 +1,8 @@
+name: Long Journey
+factions: {human: Mage, turned: Demonkin}
+weapon: {material: BLAZE_ROD, name: Old Staff}
+boss: {name: Ancient Sage, health: 200, scale: 1.4, damage: 10}
+moves:
+  mana_bolt: {name: Mana Bolt, type: beam, damage: 7, cooldown: 5, range: 18, particle: END_ROD}
+  frost_ring: {name: Frost Ring, type: burst, damage: 6, cooldown: 16, range: 5, particle: SNOWFLAKE}
+  float: {name: Lift, type: leap, damage: 0, cooldown: 10, range: 3, power: 1.1, particle: ENCHANT}

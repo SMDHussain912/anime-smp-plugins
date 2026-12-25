@@ -1,0 +1,8 @@
+name: Hidden Villages
+factions: {human: Shinobi, turned: Rogue}
+weapon: {material: IRON_SWORD, name: Ninja Blade}
+boss: {name: Tailed Beast, health: 220, scale: 3.0, damage: 12}
+moves:
+  spiral_orb: {name: Spiral Orb, type: slash, damage: 8, cooldown: 12, range: 3, particle: CLOUD}
+  fire_breath: {name: Fire Breath, type: beam, damage: 6, cooldown: 10, range: 10, particle: FLAME}
+  flicker: {name: Flicker Step, type: dash, damage: 0, cooldown: 6, range: 3, power: 1.9, particle: LARGE_SMOKE}

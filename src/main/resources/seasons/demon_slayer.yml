@@ -1,0 +1,9 @@
+name: Demon Night
+factions: {human: Slayer, turned: Demon}
+sunlight-burns: true
+weapon: {material: IRON_SWORD, name: Water Blade}
+boss: {name: Upper Demon, health: 150, scale: 1.6, damage: 10, max-damage-per-hit: 12}
+moves:
+  surface_cut: {name: Surface Cut, type: slash, damage: 6, cooldown: 8, range: 5, particle: SPLASH}
+  water_wheel: {name: Water Wheel, type: leap, damage: 7, cooldown: 14, range: 4, power: 0.9, particle: BUBBLE_POP}
+  flowing_step: {name: Flowing Step, type: dash, damage: 0, cooldown: 10, range: 3, power: 1.6, particle: SPLASH}

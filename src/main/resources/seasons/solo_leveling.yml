@@ -1,0 +1,8 @@
+name: Gate Hunters
+factions: {human: Hunter, turned: Shadow}
+weapon: {material: NETHERITE_SWORD, name: Gate Dagger}
+boss: {name: Gate Guardian, health: 180, scale: 2.0, damage: 10}
+moves:
+  quick_fang: {name: Quick Fang, type: dash, damage: 6, cooldown: 7, range: 3, power: 1.5, particle: SOUL_FIRE_FLAME}
+  dread_wave: {name: Dread Wave, type: burst, damage: 5, cooldown: 14, range: 5, particle: LARGE_SMOKE}
+  hunter_focus: {name: Hunter Focus, type: buff, cooldown: 40, power: 10, particle: ENCHANT}

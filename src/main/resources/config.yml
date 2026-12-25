@@ -1,0 +1,12 @@
+# Which file in plugins/AnimeCore/seasons/ is active
+season: demon_slayer
+
+downed:
+  choice-seconds: 30
+
+factions:
+  turned-cap-percent: 30
+
+death:
+  # How long a player spectates after choosing death. 2880 = 48 hours. Use 2 while testing.
+  spectate-minutes: 2880

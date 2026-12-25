@@ -1,0 +1,8 @@
+name: Devil Contracts
+factions: {human: Devil Hunter, turned: Fiend}
+weapon: {material: IRON_AXE, name: Saw Blade}
+boss: {name: Great Devil, health: 180, scale: 1.9, damage: 11}
+moves:
+  rip_cut: {name: Rip Cut, type: slash, damage: 8, cooldown: 9, range: 4, particle: CRIT}
+  blood_spike: {name: Blood Spike, type: beam, damage: 7, cooldown: 11, range: 10, particle: WITCH}
+  devil_pact: {name: Devil Pact, type: buff, cooldown: 60, power: 15, particle: LARGE_SMOKE}

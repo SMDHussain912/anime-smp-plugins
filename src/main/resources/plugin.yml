@@ -1,0 +1,11 @@
+name: AnimeCore
+version: 0.1.0
+main: dev.arc.anime.AnimePlugin
+api-version: '1.21'
+commands:
+  anime:
+    description: Anime SMP commands
+    usage: /anime <weapon|stats|choose|season|boss|reset|reload>
+permissions:
+  anime.admin:
+    default: op

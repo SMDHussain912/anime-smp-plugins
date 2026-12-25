@@ -1,0 +1,8 @@
+name: Wall Breach
+factions: {human: Scout, turned: Titan}
+weapon: {material: IRON_SWORD, name: Twin Steel}
+boss: {name: Wall Giant, health: 250, scale: 4.0, damage: 14}
+moves:
+  wire_rush: {name: Wire Rush, type: dash, damage: 5, cooldown: 4, range: 3, power: 2.0, particle: CLOUD}
+  gas_jump: {name: Gas Jump, type: leap, damage: 0, cooldown: 6, range: 3, power: 1.2, particle: CLOUD}
+  nape_cut: {name: Nape Cut, type: slash, damage: 10, cooldown: 12, range: 5, particle: SWEEP_ATTACK}

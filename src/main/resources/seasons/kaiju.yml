@@ -1,0 +1,8 @@
+name: Monster Defense
+factions: {human: Defender, turned: Kaiju}
+weapon: {material: IRON_SWORD, name: Defense Blade}
+boss: {name: Giant Kaiju, health: 260, scale: 4.0, damage: 13}
+moves:
+  rifle_shot: {name: Rail Shot, type: beam, damage: 7, cooldown: 6, range: 20, particle: ELECTRIC_SPARK}
+  quake_fist: {name: Quake Fist, type: burst, damage: 8, cooldown: 18, range: 5, particle: CLOUD}
+  suit_boost: {name: Suit Boost, type: buff, cooldown: 40, power: 10, particle: ELECTRIC_SPARK}

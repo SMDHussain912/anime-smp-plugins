@@ -1,0 +1,8 @@
+name: Spirits and Saucers
+factions: {human: Medium, turned: Yokai}
+weapon: {material: STONE_SWORD, name: Spirit Stick}
+boss: {name: Sky Visitor, health: 170, scale: 2.0, damage: 10}
+moves:
+  spirit_grab: {name: Spirit Grab, type: beam, damage: 6, cooldown: 9, range: 12, particle: ENCHANT}
+  turbo_run: {name: Turbo Run, type: buff, cooldown: 30, power: 8, particle: ELECTRIC_SPARK}
+  psychic_pop: {name: Psychic Pop, type: burst, damage: 6, cooldown: 16, range: 5, particle: PORTAL}

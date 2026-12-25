@@ -1,0 +1,8 @@
+name: Great Voyage
+factions: {human: Pirate, turned: Marine}
+weapon: {material: GOLDEN_SWORD, name: Captain Cutlass}
+boss: {name: Sea Warlord, health: 190, scale: 1.8, damage: 10}
+moves:
+  rubber_shot: {name: Stretch Punch, type: beam, damage: 6, cooldown: 7, range: 9, particle: CRIT}
+  gale_slash: {name: Gale Slash, type: slash, damage: 7, cooldown: 10, range: 6, particle: SWEEP_ATTACK}
+  second_wind: {name: Second Wind, type: buff, cooldown: 45, power: 12, particle: CLOUD}

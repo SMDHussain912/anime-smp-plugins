@@ -1,0 +1,8 @@
+name: Floor Clearers
+factions: {human: Player, turned: Red Player}
+weapon: {material: DIAMOND_SWORD, name: Floor Sword}
+boss: {name: Floor Boss, health: 200, scale: 2.5, damage: 11}
+moves:
+  linear_thrust: {name: Line Thrust, type: dash, damage: 7, cooldown: 8, range: 3, power: 1.4, particle: END_ROD}
+  cross_arc: {name: Cross Arc, type: slash, damage: 8, cooldown: 11, range: 4, particle: SWEEP_ATTACK}
+  star_stream: {name: Star Stream, type: burst, damage: 7, cooldown: 22, range: 4, particle: END_ROD}

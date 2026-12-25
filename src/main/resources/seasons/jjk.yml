@@ -1,0 +1,8 @@
+name: Curse War
+factions: {human: Sorcerer, turned: Curse}
+weapon: {material: STONE_SWORD, name: Cursed Tool}
+boss: {name: Special Curse, health: 170, scale: 1.8, damage: 10}
+moves:
+  black_strike: {name: Black Strike, type: slash, damage: 8, cooldown: 10, range: 4, particle: CRIT}
+  blue_pull: {name: Azure Shot, type: beam, damage: 7, cooldown: 12, range: 14, particle: SOUL_FIRE_FLAME}
+  cursed_burst: {name: Cursed Burst, type: burst, damage: 6, cooldown: 20, range: 6, particle: WITCH}
